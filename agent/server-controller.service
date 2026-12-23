@@ -1,0 +1,8 @@
+[Unit]
+Description=Server Kontroller Metrics Agent
+After=network-online.target
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/server-controller/agent.env
+ExecStart=/opt/server-controller/server-agent.sh

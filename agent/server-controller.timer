@@ -1,0 +1,11 @@
+[Unit]
+Description=Kirim metrik VPS setiap menit
+
+[Timer]
+OnBootSec=30s
+OnUnitActiveSec=60s
+AccuracySec=5s
+Unit=server-controller.service
+
+[Install]
+WantedBy=timers.target

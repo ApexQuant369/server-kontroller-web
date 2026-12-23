@@ -1,0 +1,1 @@
+{"name":"server-kontroller","version":"1.0.0","private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start"},"dependencies":{"jszip":"^3.10.2","lucide-react":"^0.468.0","next":"16.3.5","postgres":"^3.4.5","react":"19.2.4","react-dom":"19.2.4"},"devDependencies":{"@types/node":"^20","@types/react":"^19","@types/react-dom":"^19","typescript":"^5"}}
